@@ -1,0 +1,14 @@
+# Manuscript sources and PDFs must not be committed (the paper is not yet published)
+*.tex
+*.bib
+*.bbl
+*.bst
+*.cls
+*.pdf
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# macOS
+.DS_Store
